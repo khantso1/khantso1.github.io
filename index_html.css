@@ -14,8 +14,8 @@ body { background-color:#FCF6FE; padding:0;  margin: 0; }
 .textstyle1 { text-align:right; }
 #container_42f466dc { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:11px; background-color:rgba(252, 246, 254, 0.8);  }
 #container_42f466dc_padding { margin: 15px 70px 15px 60px; display: block;  }
-.textstyle2 { font-size:13pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#FFFFFF;  }
-.textstyle3 { text-align:center; }
+.textstyle2 { text-align:center; }
+.textstyle3 { font-size:13pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#FFFFFF;  }
 #container_78bff89b { vertical-align: top; position:relative; display: inline-block; width:87%; min-height:1173px; max-width:900px; background:none;  }
 .textstyle4 { text-align:left; }
 #carousel_1bdf4e8c { overflow:hidden; vertical-align: bottom; position:relative; display: inline-block; width:100%; height:376px; background:none;  }
@@ -36,7 +36,7 @@ body { background-color:#FCF6FE; padding:0;  margin: 0; }
 .textstyle9 { font-size:12pt; font-family:'Lucida Sans Unicode', 'Lucida Grande', sans-serif; color:#000000; line-height: 1.5;  }
 #container_3abda5d0 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; background:none;  }
 #container_3abda5d0_padding { margin: 10px; display: block;  }
-#container_95f5da2 { vertical-align: top; position:relative; display: inline-block; width:28%; min-height:206px; background:none;  }
+#container_95f5da2 { vertical-align: top; position:relative; display: inline-block; width:28%; min-height:61px; background:none;  }
 #container_95f5da2_padding { margin: 10px; display: block;  }
 .textstyle10 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000; font-weight:bold; line-height: 1.5;  }
 #container_5475a51b { vertical-align: top; position:relative; display: inline-block; width:72%; min-height:206px; background:none;  }
@@ -45,7 +45,7 @@ body { background-color:#FCF6FE; padding:0;  margin: 0; }
 .ulstyle1 { margin:0; font-size: 12pt; color:#000000;  }
 #container_313f930 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:150px; background:none;  }
 #container_313f930_padding { margin: 10px; display: block;  }
-#container_42d8d902 { vertical-align: top; position:relative; display: inline-block; width:28%; min-height:323px; background:none;  }
+#container_42d8d902 { vertical-align: top; position:relative; display: inline-block; width:28%; min-height:61px; background:none;  }
 #container_42d8d902_padding { margin: 10px; display: block;  }
 #container_3ef7e28a { vertical-align: top; position:relative; display: inline-block; width:72%; min-height:206px; background:none;  }
 #container_3ef7e28a_padding { margin: 10px; display: block;  }
